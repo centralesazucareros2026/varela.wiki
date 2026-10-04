@@ -58,7 +58,7 @@ Varela, Félix. *Letters to Elpidio*. Edited by Felipe J. Estévez. Paulist Pres
 
 Varela, Félix. *Xicoténcatl: An Anonymous Historical Novel about the Events Leading Up to the Conquest of the Aztec Empire*. Translated by Guillermo I. Castillo-Feliú. University of Texas Press, 1999.
 
-#1800-1899
+## 1800-1899
 
 Mestre y Domínguez, José Manuel, Félix Varela y Morales, and José Zacarías González del Valle. *De la filosofía en la Habana*. Imprenta “La Antilla,” 1862.
 
