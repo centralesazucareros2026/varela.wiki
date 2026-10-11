@@ -18,6 +18,8 @@ Entre sus principales obras se encuentran Lecciones de Filosofía, Miscelánea F
 
 Félix Varela murió en San Agustín de la Florida el 25 de febrero de 1853. Su trayectoria como sacerdote, educador, filósofo, escritor y político lo convirtió en una figura fundamental de la historia intelectual cubana. Su obra continúa siendo estudiada por su influencia en la formación del pensamiento político, cultural y nacional de Cuba.
 
+## **Referencias**
+
 - Library of Congress — El pensamiento de Félix Varela.
 - Library of Congress — Análisis crítico de la Biobibliografía del Padre Félix Varela y Morales.
 - PARES — Portal de Archivos Españoles, Ministerio de Cultura de España.
