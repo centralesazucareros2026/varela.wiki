@@ -1,8 +1,8 @@
 Welcome to the varela wiki!
 
-**# Biografía**
+#**Biografía**
 
-**## Educador, filósofo y precursor del pensamiento cubano**
+##**Educador, filósofo y precursor del pensamiento cubano**
 
 La vida y obra de Félix Varela ocupan un lugar fundamental en la historia intelectual, educativa y política de Cuba.
 Félix Francisco José María de la Concepción Varela y Morales nació en La Habana el 20 de noviembre de 1788. Hijo del militar español Francisco Varela y Pérez y de María Josefa Morales y Medina, recibió desde temprano una formación marcada por la religión y el estudio. Durante parte de su infancia vivió en San Agustín de la Florida.
